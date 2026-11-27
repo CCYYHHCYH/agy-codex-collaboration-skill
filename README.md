@@ -89,6 +89,10 @@ python skills/codex-bridge/scripts/codex_bridge.py watch --thread <THREAD_ID> --
 - **Sandbox permissions**: Because `~/.codex/sessions` and the bundled `codex` binary live outside your project workspace, Antigravity will ask to run `codex_bridge.py` outside the sandbox.
 - **Unloaded threads (headless fallback)**: If the target thread is not currently open in Codex Desktop, start a temporary local `codex app-server --listen ws://127.0.0.1:18765` and pass `--remote ws://127.0.0.1:18765 --resume` to `queue`.
 
+## Community
+
+Discussion, feedback, and updates are also shared on [LINUX DO](https://linux.do/).
+
 ## License
 
 [MIT](./LICENSE)

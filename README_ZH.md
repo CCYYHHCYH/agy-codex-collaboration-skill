@@ -89,6 +89,10 @@ python skills/codex-bridge/scripts/codex_bridge.py watch --thread <THREAD_ID> --
 - **终端沙箱权限**：由于 `~/.codex/sessions` 和 `codex` 程序目录位于工作区之外，Antigravity 运行该脚本时需要申请在沙箱外执行。
 - **未在界面打开的会话（无头兜底）**：若目标会话当前未加载在 Codex 桌面端中，可临时启动 `codex app-server --listen ws://127.0.0.1:18765`，并在 `queue` 时传入 `--remote ws://127.0.0.1:18765 --resume`。
 
+## 社区交流
+
+本项目也在 [LINUX DO](https://linux.do/) 社区分享与交流，欢迎反馈与讨论。
+
 ## 开源协议
 
 [MIT](./LICENSE)
